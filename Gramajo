@@ -1,0 +1,13 @@
+1) lo utilizimos para indicar a que repositorio queremos mandar el archivo,
+si no lo utilizamos y esta el repositorio de otra persona lo manda a ese repo-
+sitorio, por eso siempre hay que verificar si hay otro repositorio que no sea
+el tuyo.
+
+2) El git add lo que hace es preparar el archivo para mandarlo y el git push
+lo que hace es subir el archivo ya preparado con el git add al repositorio.
+
+3) Porque el git push origin main hace que se guarda en la rama principal y 
+el git push da error.
+
+4) 
+
