@@ -1,0 +1,7 @@
+git remote add origin lo utilizamos para subir los cambios a la rama main,rama principal, si no lo utilizamos, no podemos pushearnos.
+
+cuando la creamos le ponen "origin main" porque queremos mover todos los archivos a la rama original, asi podemos subir todo los cambios que hagamos
+
+el commit se utiliza para guardar (archivo/carpeta) con un mensaje, el mensaje que debemos poner debe ser claro y consiso
+
+github sirve para que todo lo que hicimos en la terminal quede guardado, eso queda guardado en githu y antes, crearemos un nuevo repositorio
